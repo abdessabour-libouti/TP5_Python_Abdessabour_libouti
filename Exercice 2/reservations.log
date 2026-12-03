@@ -1,0 +1,6 @@
+2026-12-03 19:53:46 | INFO | SUCCES | Réservation confirmée pour Salma [CLI-0001] (4 places) sur 'Concert'.
+2026-12-03 19:53:46 | WARNING | FILE_ATTENTE | Capacité atteinte pour 'Concert' (4/5). Yassir [CLI-0002] ajouté à la file d'attente (2 places).
+2026-12-03 19:53:46 | ERROR | ECHEC | Événement='Concert' | Client='INCONNU' | Places=2 | Nom du client requis.
+2026-12-03 19:53:46 | ERROR | ECHEC | Événement='Concert' | Client='Omar' | Places=-1 | Nombre de places invalide.
+2026-12-03 19:53:46 | INFO | LIBERATION | 2 places libérées sur 'Concert'.
+2026-12-03 19:53:46 | INFO | FILE_VALIDE | File d'attente validée : Yassir [CLI-0002] (2 places) confirmé sur 'Concert'.

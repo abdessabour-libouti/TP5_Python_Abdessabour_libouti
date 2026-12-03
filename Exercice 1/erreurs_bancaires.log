@@ -1,0 +1,2 @@
+2026-12-03 19:37:46 | ERROR | Compte 'Alice' - Montant de dépôt invalide (-50€) : le montant doit être positif.
+2026-12-03 19:37:46 | ERROR | Compte 'Alice' - Solde insuffisant (100€) pour un retrait de 150€.
